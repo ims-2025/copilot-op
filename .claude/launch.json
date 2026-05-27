@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "operator-cockpit",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3210,
+      "cwd": "/Users/cg/Documents/Claude/Projects/Managed Services Brand/operator-cockpit"
+    }
+  ]
+}
