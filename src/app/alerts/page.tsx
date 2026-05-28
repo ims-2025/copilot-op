@@ -125,7 +125,7 @@ export default function AlertsPage() {
   );
 }
 
-function Stat({ label, value, delta, tone, icon: Icon }: { label: string; value: string; delta?: string; tone?: "pos" | "neg" | "warn"; icon?: React.ComponentType<{ size?: number; className?: string }> }) {
+function Stat({ label, value, delta, tone, icon: Icon }: { label: string; value: string; delta?: string; tone?: "pos" | "neg" | "warn"; icon?: React.ComponentType<any> }) {
   return (
     <div className="rounded-xl border border-border bg-bg-raised/70 px-4 py-3.5">
       <div className="text-[11px] uppercase tracking-wider text-fg-subtle mb-2 flex items-center gap-1.5">

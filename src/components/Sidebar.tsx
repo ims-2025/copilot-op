@@ -18,7 +18,7 @@ import {
 import { useClient } from "./ClientContext";
 import { cn } from "@/lib/cn";
 
-const NAV: { href: string; label: string; icon: React.ComponentType<{ size?: number; className?: string }>; group?: string }[] = [
+const NAV: { href: string; label: string; icon: React.ComponentType<any>; group?: string }[] = [
   { href: "/", label: "Overview", icon: LayoutDashboard },
   { href: "/payments", label: "Payments", icon: Wallet },
   { href: "/risk", label: "Risk & Fraud", icon: ShieldAlert },
